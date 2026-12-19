@@ -1,0 +1,34 @@
+% stored table tab:appprecheck; input of tools/make_tables.py
+\begin{table}[ht]
+\caption{Corrected model-free screen of the hand-designed statistics. The
+original screen preceded variant training; these corrected rates were computed post hoc.
+The rate is the fraction of held-out tasks whose fitted statistic-based estimate crosses the
+corresponding endpoint of the selected coordinate projection of the finite
+training-task hull in the direction of the true coordinate. Crossing that supporting plane
+certifies leaving the hull, but the rate is a one-axis sufficient test and is
+not a Euclidean hull-distance measure. Bold marks only crossing rates of at
+least $0.80$; the outcome also applies the normalized-error condition stated
+in the text and distinguishes the corrected verdict from a retained historical
+run.}
+\label{tab:appprecheck}
+\begin{center}\scriptsize\setlength{\tabcolsep}{6pt}
+\begin{tabular}{llccl}
+\toprule
+Family & statistic $\phi$ & moderate & extreme & outcome \\
+\midrule
+HalfCheetah-Vel & mean forward speed & $\mathbf{1.00}$ & $\mathbf{1.00}$ & kept \\
+Ant-Dir & mean velocity vector & $\mathbf{0.90}$ & $\mathbf{0.80}$ & passes moderate \\
+Ant-Goal & reward-weighted position & $0.50$ & $\mathbf{1.00}$ & marginal; retained run \\
+Humanoid-Dir & mean of two observation dims & $0.10$ & $0.00$ & excluded \\
+mw-reach & mean selected obs. coordinates & $\mathbf{0.80}$ & $\mathbf{1.00}$ & kept \\
+mw-reach-wall & mean selected obs. coordinates & $\mathbf{0.90}$ & $\mathbf{1.00}$ & kept \\
+mw-pick-place & mean selected obs. coordinates & $\mathbf{0.80}$ & $\mathbf{1.00}$ & kept \\
+mw-soccer & mean selected obs. coordinates & $\mathbf{1.00}$ & $\mathbf{1.00}$ & kept \\
+mw-plate-slide & mean selected obs. coordinates & $\mathbf{0.80}$ & $\mathbf{1.00}$ & kept \\
+mw-push & mean selected obs. coordinates & $0.00$ & $0.00$ & excluded \\
+Hopper-Mass, Walker-Mass & mean state response & $0.00$ & $0.00$ & excluded \\
+Hopper-Friction, Walker-Friction & mean state response & $0.00$ & $0.00$ & excluded \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+
+# Outputs of reproduce.py and default output roots of the trainers and readouts
+/out/
+/results/
+/results_tf/
+/checkpoints/
+/offline_data/
+
+# Result files unpacked from data/results.tar.xz by reproduce.py
+/data/unpacked/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store

@@ -1,0 +1,6 @@
+# reproduce.py: the tables, numbers and figures need numpy, pandas, matplotlib and scipy;
+# the selfcontext target also needs torch (CPU is enough), see requirements.txt
+numpy>=1.23
+pandas>=1.5
+matplotlib>=3.7
+scipy>=1.10

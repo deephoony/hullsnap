@@ -1,0 +1,21 @@
+% stored table tab:appdecomp; input of tools/make_tables.py
+\begin{table}[ht]
+\caption{Decomposition of the return gap on HalfCheetah-Vel, six seeds, seed sd
+in parentheses. Bold marks the larger of the two terms in each row, that is the
+binding constraint there. The two sides are never added.}
+\label{tab:appdecomp}
+\begin{center}\scriptsize\setlength{\tabcolsep}{6pt}
+\begin{tabular}{lcccc}
+\toprule
+Band & total gap & oracle-code contribution & remaining expert gap & recovered by oracle code \\
+\midrule
+moderate below & $61.53$ $(2.12)$ & $\mathbf{+32.92}$ $(8.05)$ & $28.61$ $(7.72)$ & $53.4\%$ $(12.8)$ \\
+extreme below & $160.75$ $(2.26)$ & $\mathbf{+103.24}$ $(10.62)$ & $57.50$ $(9.20)$ & $64.2\%$ $(6.0)$ \\
+\emph{all below} $[0.1, 1.0]$ & $111.14$ $(2.18)$ & $\mathbf{+68.08}$ $(8.67)$ & $43.06$ $(7.70)$ & $61.2\%$ $(7.2)$ \\
+moderate above & $53.91$ $(2.84)$ & $-28.83$ $(14.81)$ & $\mathbf{82.74}$ $(13.78)$ & $-54.3\%$ \\
+extreme above & $138.51$ $(3.78)$ & $-427.66$ $(120.12)$ & $\mathbf{566.17}$ $(121.27)$ & $-308.3\%$ \\
+\emph{all above} $[3.1, 4.0]$ & $96.21$ $(3.18)$ & $-228.24$ $(64.18)$ & $\mathbf{324.46}$ $(64.58)$ & $-237.3\%$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

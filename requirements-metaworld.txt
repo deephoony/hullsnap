@@ -1,0 +1,3 @@
+-r requirements.txt
+metaworld==3.0.0
+mujoco==3.6.0

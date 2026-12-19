@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "What In-Context Reinforcement Learners Infer About Unseen Tasks"
+authors:
+  - family-names: Jeong
+    given-names: Chang-Hoon
+  - family-names: Shin
+    given-names: Kisung
+  - family-names: Sul
+    given-names: Hanwool
+  - family-names: Jang
+    given-names: Luna Sung-eun
+  - family-names: Zhang
+    given-names: Byoung-Tak
+repository-code: "https://github.com/deephoony/hullsnap"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "What In-Context Reinforcement Learners Infer About Unseen Tasks"
+  authors:
+    - family-names: Jeong
+      given-names: Chang-Hoon
+    - family-names: Shin
+      given-names: Kisung
+    - family-names: Sul
+      given-names: Hanwool
+    - family-names: Jang
+      given-names: Luna Sung-eun
+    - family-names: Zhang
+      given-names: Byoung-Tak
+  collection-title: "International Conference on Learning Representations"
+  year: 2027

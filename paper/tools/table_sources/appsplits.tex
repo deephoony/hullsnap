@@ -1,0 +1,28 @@
+% stored table tab:appsplits; input of tools/make_tables.py
+\begin{table}[ht]
+\caption{The training hull and two held-out generator bands. For MetaWorld,
+brackets show the declared band on the shifted axis, while parentheses show the
+full Euclidean distance in goal space to the convex hull of the 20 sampled
+training goals. The dynamics families are listed in $\log_{1.5}$ units.}
+\label{tab:appsplits}
+\begin{center}\scriptsize\setlength{\tabcolsep}{2.4pt}
+\begin{tabular}{@{}p{0.15\linewidth}p{0.18\linewidth}p{0.315\linewidth}p{0.315\linewidth}@{}}
+\toprule
+Family (units) & training hull & moderate band (distance) & extreme band (distance) \\
+\midrule
+HalfCheetah-Vel (m/s) & $[1.1, 3.0]$ & $[0.6,1.0] \cup [3.1,3.5]$\newline ($0.1$ to $0.5$) & $[0.1,0.5] \cup [3.6,4.0]$\newline ($0.6$ to $1.0$) \\
+Ant-Dir (rad) & $[1.571, 4.555]$ & $0.157$ to $0.785$ past each edge & $0.942$ to $1.571$ past each edge \\
+Humanoid-Dir (rad) & $[1.571, 4.555]$ & $0.157$ to $0.785$ past each edge & $0.942$ to $1.571$ past each edge \\
+Ant-Goal & convex polygon of the $20$ points at $r\in\{0.8,1.2\}$, $a\in[-\pi/2,\pi/2]$ & $r = 1.6$, same sampled angles\newline ($0.4$ radial) & $r = 1.6$, left arc at $93.7$ to $123.1$ degrees, $9$ tasks\newline ($0.41$ to $0.88$) \\
+Hopper/Walker-Mass (log) & $[-0.974, 0.974]$ & $\pm[1.077, 1.487]$\newline ($0.10$ to $0.51$) & $\pm[1.590, 2.000]$\newline ($0.62$ to $1.03$) \\
+Hopper/Walker-Friction (log) & $[-0.974, 0.974]$ & $\pm[1.077, 1.487]$\newline ($0.10$ to $0.51$) & $\pm[1.590, 2.000]$\newline ($0.62$ to $1.03$) \\
+mw-reach ($z$, m) & convex hull of 20 sampled goals & $[0.135, 0.185]$\newline ($0.01094$ to $0.06917$) & $[0.275, 0.300]$\newline (dropped; $0.15092$ to $0.18189$) \\
+mw-reach-wall ($z$, m) & convex hull of 20 sampled goals & $[0.135, 0.185]$\newline ($0.01087$ to $0.06775$) & $[0.275, 0.300]$\newline (dropped; $0.15088$ to $0.17823$) \\
+mw-push ($x$, m) & convex hull of 20 sampled goals & $[-0.040, 0.010]$\newline ($0.01036$ to $0.06071$) & $[0.075, 0.100]$\newline (dropped; $0.12565$ to $0.15041$) \\
+mw-soccer ($x$, m) & convex hull of 20 sampled goals & $[0.028, 0.055]$\newline ($0.08323$ to $0.11074$) & $[0.075, 0.100]$\newline (dropped; $0.13065$ to $0.15531$) \\
+mw-pick-place ($z$, m) & convex hull of 20 sampled goals & $[0.100, 0.150]$\newline ($0.01077$ to $0.06478$) & $[0.265, 0.300]$\newline (dropped; $0.17604$ to $0.21172$) \\
+mw-plate-slide ($x$, m) & convex hull of 20 sampled goals & $[-0.045, 0.025]$\newline ($0.01037$ to $0.08043$) & $[0.075, 0.100]$\newline (dropped; $0.13064$ to $0.15521$) \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

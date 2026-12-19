@@ -1,0 +1,22 @@
+% stored table tab:appmwswap; input of tools/make_tables.py
+\begin{table}[ht]
+\caption{The architecture intervention, model by model, six seeds, with
+OOD the moderate band. Bold marks the higher success rate and the smaller
+absolute gap of each pair.}
+\label{tab:appmwswap}
+\begin{center}\scriptsize\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{2}{c}{training success} & \multicolumn{2}{c}{OOD success} & \multicolumn{2}{c}{OOD readout gap (m)} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Family & control & statsC & control & statsC & control & statsC \\
+\midrule
+reach & $\mathbf{0.975 {\pm} 0.038}$ & $0.967 {\pm} 0.037$ & $0.600 {\pm} 0.082$ & $\mathbf{0.883 {\pm} 0.069}$ & $-0.047 {\pm} 0.001$ & $\mathbf{-0.035 {\pm} 0.006}$ \\
+reach-wall & $\mathbf{0.842 {\pm} 0.079}$ & $0.775 {\pm} 0.138$ & $0.650 {\pm} 0.050$ & $\mathbf{0.733 {\pm} 0.170}$ & $-0.047 {\pm} 0.006$ & $\mathbf{-0.036 {\pm} 0.009}$ \\
+pick-place & $\mathbf{0.992 {\pm} 0.019}$ & $0.917 {\pm} 0.047$ & $0.633 {\pm} 0.170$ & $\mathbf{0.767 {\pm} 0.125}$ & $-0.029 {\pm} 0.027$ & $\mathbf{+0.004 {\pm} 0.039}$ \\
+soccer & $\mathbf{0.925 {\pm} 0.063}$ & $0.733 {\pm} 0.114$ & $0.217 {\pm} 0.121$ & $\mathbf{0.317 {\pm} 0.134}$ & $-0.155 {\pm} 0.076$ & $\mathbf{-0.096 {\pm} 0.036}$ \\
+plate-slide & $\mathbf{1.000 {\pm} 0.000}$ & $\mathbf{1.000 {\pm} 0.000}$ & $0.717 {\pm} 0.069$ & $\mathbf{1.000 {\pm} 0.000}$ & $-0.048 {\pm} 0.006$ & $\mathbf{-0.034 {\pm} 0.013}$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

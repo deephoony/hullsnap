@@ -1,0 +1,41 @@
+default palette: navy-amber
+fig1 left: training range 1.1 to 3.0 m/s, 20 training tasks, task in the prompt 3.80, estimate 2.986
+fig1 right: band means of achieved speed {'below_extreme': 1.1552, 'below_moderate': 1.1457, 'hull': 2.0472, 'near': 2.9348, 'far': 2.9865}
+wrote figures/fig1_concept_rev.pdf  5.50 x 2.00 in  (navy-amber)
+fig2 left mean prompt speed value at the last task 4.038
+fig2 left teacher-forced probe value at the last task 3.108
+fig2 left first-step probe value at the last task 3.095
+fig2 left action inversion value at the last task 2.925
+fig2 left achieved speed value at the last task 2.904
+fig2 left input control value at the last task 2.050
+fig2 right cheetah-vel pdt gain 0.0584 sd 0.0272 cv 0.963 canonical_only False
+fig2 right cheetah-vel dpt gain 0.4574 sd 0.0777 cv 0.963 canonical_only False
+fig2 right ant-dir below pdt gain -0.2590 sd 0.0927 cv 0.903 canonical_only False
+fig2 right ant-dir below dpt gain 0.2750 sd 0.2998 cv 0.892 canonical_only False
+fig2 right ant-dir above pdt gain -0.7458 sd 0.2165 cv 0.903 canonical_only False
+fig2 right ant-dir above dpt gain 0.2411 sd 0.2300 cv 0.892 canonical_only False
+fig2 right ant-goal pdt gain 0.2673 sd 0.0459 cv 0.980 canonical_only False
+fig2 right ant-goal dpt gain -0.0608 sd 0.0988 cv 0.845 canonical_only False
+fig2 right hopper-mass dpt gain 0.0119 sd 0.0564 cv 0.808 canonical_only False
+fig2 right walker-mass dpt gain -0.6705 sd 0.1029 cv 0.714 canonical_only True
+fig2 right mw-push dpt gain -0.2137 sd 0.0758 cv 0.719 canonical_only True
+fig2 right mw-plate-slide dpt gain -0.0227 sd 0.0531 cv 0.782 canonical_only False
+wrote figures/fig2_readouts_rev.pdf  5.50 x 2.58 in  (navy-amber)
+fig3 left nearest_hull ['extreme_below -162.61', 'moderate_below -66.33', 'moderate_above -100.43', 'extreme_above -200.48']
+fig3 left inferred ['extreme_below -58.63', 'moderate_below -34.01', 'moderate_above -130.76', 'extreme_above -630.90']
+fig3 left oracle ['extreme_below -59.37', 'moderate_below -33.41', 'moderate_above -129.26', 'extreme_above -628.14']
+fig3 left expert extreme_below -1.87
+fig3 left expert moderate_below -4.79
+fig3 left expert moderate_above -46.52
+fig3 left expert extreme_above -61.97
+fig3 middle achieved speed control 2.9809 widened 3.3268
+fig3 middle action inversion control 2.9826 widened 3.3155
+fig3 middle rollout-state probe control 2.9601 widened 3.2997
+fig3 middle input control control 2.8757 widened 3.1428
+fig3 right Prompt-DT S probe 0.0584 sd 0.0272  speed -0.0833 sd 0.0524  params 657822
+fig3 right Prompt-DT M probe 0.2279 sd 0.0255  speed -0.0741 sd 0.0354  params 4864545
+fig3 right Prompt-DT L probe 0.3694 sd 0.1194  speed -0.0951 sd 0.0271  params 38080551
+fig3 right mini-DPT S probe 0.4574 sd 0.0777  speed 0.6304 sd 0.1483  params 800650
+fig3 right mini-DPT M probe 0.6221 sd 0.0672  speed 0.2803 sd 0.0482  params 6333198
+wrote figures/fig3_walls_rev.pdf  5.50 x 2.45 in  (navy-amber)
+verification: 255 checks (78 against ledger.json ids), 0 failed

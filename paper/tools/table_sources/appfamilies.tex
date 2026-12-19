@@ -1,0 +1,34 @@
+% stored table tab:appfamilies; input of tools/make_tables.py
+\begin{table}[ht]
+\caption{The fourteen families, with the task parameter, its dimension
+$d_\theta$, the observation and action dimensions, and the rule that generates
+the $40$ task parameters. Every family has an episode cap of $200$ steps.}
+\label{tab:appfamilies}
+\begin{center}\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{llccc@{\hspace{4pt}}p{0.27\linewidth}}
+\toprule
+Family & task parameter $\theta$ & $d_\theta$ & $|S|$ & $|A|$ & grid over the $40$ tasks \\
+\midrule
+\multicolumn{6}{l}{\emph{Reward-shift families (MuJoCo)}} \\
+HalfCheetah-Vel & target forward speed (m/s) & $1$ & $20$ & $6$ & $\theta_i = 0.1 + 0.1\,i$ \\
+Ant-Dir & target heading (rad) & $1$ & $27$ & $8$ & $\theta_i = i\pi/20$ \\
+Humanoid-Dir & target heading (rad) & $1$ & $376$ & $17$ & $\theta_i = i\pi/20$ \\
+Ant-Goal & goal position $(x,y)$ & $2$ & $29$ & $8$ & training goals on two semicircles, held-out goals on a third, see text \\
+\addlinespace[2pt]
+\multicolumn{6}{l}{\emph{Dynamics families (MuJoCo)}} \\
+Hopper-Mass & $\log_{1.5}$ body mass multiplier & $1$ & $11$ & $3$ & geometric, $1.5^{-2}$ to $1.5^{2}$ \\
+Walker-Mass & $\log_{1.5}$ body mass multiplier & $1$ & $17$ & $6$ & geometric, $1.5^{-2}$ to $1.5^{2}$ \\
+Hopper-Friction & $\log_{1.5}$ geom friction multiplier & $1$ & $11$ & $3$ & geometric, $1.5^{-2}$ to $1.5^{2}$ \\
+Walker-Friction & $\log_{1.5}$ geom friction multiplier & $1$ & $17$ & $6$ & geometric, $1.5^{-2}$ to $1.5^{2}$ \\
+\addlinespace[2pt]
+\multicolumn{6}{l}{\emph{Goal-box families (MetaWorld), shifted goal axis in brackets}} \\
+mw-reach & goal $(x,y,z)$ [$z$] & $3$ & $36$ & $4$ & farthest-point grid per band \\
+mw-reach-wall & goal $(x,y,z)$ [$z$] & $3$ & $36$ & $4$ & farthest-point grid per band \\
+mw-push & goal $(x,y,z)$ [$x$] & $3$ & $36$ & $4$ & farthest-point grid per band \\
+mw-soccer & goal $(x,y,z)$ [$x$] & $3$ & $36$ & $4$ & farthest-point grid per band \\
+mw-pick-place & goal $(x,y,z)$ [$z$] & $3$ & $36$ & $4$ & farthest-point grid per band \\
+mw-plate-slide & goal $(x,y,z)$ [$x$] & $3$ & $36$ & $4$ & farthest-point grid per band \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

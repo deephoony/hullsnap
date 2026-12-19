@@ -1,0 +1,41 @@
+% stored table tab:appreturns; input of tools/make_tables.py
+\begin{table}[ht]
+\caption{Band-mean return by split, few-shot, six seeds. Bold marks the
+higher return of the two architectures within a split, and the expert column is
+the SAC expert on the same splits.}
+\label{tab:appreturns}
+\begin{center}\scriptsize\setlength{\tabcolsep}{0.7pt}
+\begin{tabular}{lcccccc@{\hspace{1.5pt}}l}
+\toprule
+ & \multicolumn{2}{c}{ID} & \multicolumn{2}{c}{OOD moderate} & \multicolumn{2}{c}{OOD extreme} & expert \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Family & PDT & DPT & PDT & DPT & PDT & DPT & ID/mod/ext \\
+\midrule
+HalfCheetah-Vel & $-27.6{\pm}0.7$ & $\mathbf{-26.5{\pm}1.2}$ & $-91.5{\pm}2.2$ & $\mathbf{-52.3{\pm}6.1}$ & $-185.1{\pm}6.0$ & $\mathbf{-104.0{\pm}6.4}$ & $-22.1/-25.7/-31.9$ \\
+Ant-Goal & $-96.0{\pm}1.7$ & $\mathbf{-72.4{\pm}3.4}$ & $-180.4{\pm}6.4$ & $\mathbf{-172.2{\pm}5.7}$ & $-266.3{\pm}12.5$ & $\mathbf{-218.3{\pm}9.3}$ & $-59.0/-78.0/-82.1$ \\
+Ant-Dir & $877.1{\pm}15.5$ & $\mathbf{897.6{\pm}14.8}$ & $638.0{\pm}27.5$ & $\mathbf{682.3{\pm}34.6}$ & $85.7{\pm}21.9$ & $\mathbf{239.8{\pm}39.3}$ & $902.5/863.0/941.5$ \\
+Humanoid-Dir & $675.2{\pm}17.3$ & $\mathbf{806.9{\pm}24.1}$ & $663.8{\pm}42.3$ & $\mathbf{848.2{\pm}53.1}$ & $647.2{\pm}27.9$ & $\mathbf{793.1{\pm}42.7}$ & $997.7/1037.0/1055.5$ \\
+Hopper-Mass & $\mathbf{552.0{\pm}24.6}$ & $454.3{\pm}29.7$ & $504.4{\pm}44.2$ & $\mathbf{527.5{\pm}40.8}$ & $446.1{\pm}28.0$ & $\mathbf{548.3{\pm}25.5}$ & $614.1/612.5/607.3$ \\
+Walker-Mass & $\mathbf{685.6{\pm}19.1}$ & $668.4{\pm}15.0$ & $532.0{\pm}63.2$ & $\mathbf{581.6{\pm}21.5}$ & $459.8{\pm}83.0$ & $\mathbf{480.4{\pm}23.6}$ & $770.6/701.0/654.5$ \\
+Hopper-Friction & $\mathbf{576.3{\pm}19.7}$ & $492.0{\pm}44.4$ & $435.4{\pm}24.9$ & $\mathbf{474.1{\pm}24.3}$ & $376.2{\pm}25.0$ & $\mathbf{391.9{\pm}44.2}$ & $621.4/587.4/470.4$ \\
+Walker-Friction & $\mathbf{692.4{\pm}21.9}$ & $652.2{\pm}21.9$ & $595.5{\pm}18.4$ & $\mathbf{651.1{\pm}62.3}$ & $579.8{\pm}30.4$ & $\mathbf{628.5{\pm}47.3}$ & $803.9/771.0/775.8$ \\
+\bottomrule
+\end{tabular}
+
+\vspace{4pt}
+\begin{tabular}{lcccc@{\hspace{6pt}}l}
+\toprule
+ & \multicolumn{2}{c}{ID} & \multicolumn{2}{c}{OOD moderate} & expert \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Family & PDT & DPT & PDT & DPT & ID / moderate \\
+\midrule
+mw-reach & $\mathbf{1830.6 \pm 5.8}$ & $1239.9 \pm 68.7$ & $\mathbf{1598.3 \pm 38.3}$ & $1158.3 \pm 187.0$ & $1857.7$ / $1856.3$ \\
+mw-reach-wall & $\mathbf{1741.1 \pm 38.5}$ & $1380.7 \pm 28.7$ & $\mathbf{1600.1 \pm 47.8}$ & $1101.9 \pm 92.7$ & $1836.8$ / $1841.7$ \\
+mw-push & $\mathbf{1473.1 \pm 47.4}$ & $1451.4 \pm 67.3$ & $\mathbf{929.9 \pm 71.3}$ & $672.4 \pm 122.9$ & $1651.0$ / $1653.3$ \\
+mw-soccer & $1095.7 \pm 70.5$ & $\mathbf{1171.4 \pm 64.3}$ & $199.2 \pm 76.7$ & $\mathbf{276.8 \pm 69.3}$ & $1573.5$ / $1630.7$ \\
+mw-pick-place & $1430.4 \pm 53.4$ & $\mathbf{1519.2 \pm 52.7}$ & $989.6 \pm 89.5$ & $\mathbf{1268.0 \pm 60.5}$ & $1598.8$ / $1589.6$ \\
+mw-plate-slide & $1656.4 \pm 4.2$ & $\mathbf{1663.9 \pm 2.8}$ & $1265.7 \pm 88.6$ & $\mathbf{1493.7 \pm 63.0}$ & $1678.2$ / $1678.2$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

@@ -1,0 +1,20 @@
+% stored table tab:appbehav; input of tools/make_tables.py
+\begin{table}[ht]
+\caption{Steady-state behavior on HalfCheetah-Vel, $t \geq 100$, six seeds,
+band means. Bold marks the better reward per step in the far-above band, where
+the oracle and boundary codes are the two conditions being compared.}
+\label{tab:appbehav}
+\begin{center}\scriptsize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llccccccc}
+\toprule
+condition & band & $v$ & $v - \theta$ & $v -$ edge & torso height & $|$pitch$|$ max & reward/step & residual \\
+\midrule
+oracle & in hull & $2.039$ & $-0.011$ & $-0.011$ & $-0.119$ & $0.233$ & $-0.060$ & $-0.012$ \\
+oracle & below $[0.1, 1.0]$ & $0.503$ & $-0.047$ & $-0.597$ & $-0.108$ & $0.332$ & $-0.234$ & $-0.043$ \\
+oracle & above $[3.1, 3.5]$ & $2.964$ & $-0.336$ & $-0.036$ & $-0.120$ & $0.195$ & $-0.423$ & $-0.063$ \\
+oracle & above $[3.6, 4.0]$ & $0.803$ & $-2.997$ & $-2.197$ & $-0.193$ & $0.089$ & $-3.045$ & $-0.048$ \\
+boundary & above $[3.6, 4.0]$ & $2.988$ & $-0.812$ & $-0.012$ & $-0.112$ & $0.147$ & $\mathbf{-0.862}$ & $-0.050$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

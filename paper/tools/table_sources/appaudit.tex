@@ -1,0 +1,20 @@
+% stored table tab:appaudit; input of tools/make_tables.py
+\begin{table}[ht]
+\caption{Model-free prompt check of the context, HalfCheetah-Vel. Each entry is the
+slope of the raw context readout against the true parameter, with no model
+involved. Bold marks the composition whose readout follows the parameter best in each
+region.}
+\label{tab:appaudit}
+\begin{center}\scriptsize\setlength{\tabcolsep}{8pt}
+\begin{tabular}{lccc}
+\toprule
+Context composition & below the hull & in hull & above the hull \\
+\midrule
+mini-DPT context, $H = 100$ & $+0.987$ & $+0.953$ & $+0.882$ \\
+prompt i.i.d., $P = 100$ & $+0.987$ & $+0.953$ & $+0.882$ \\
+prompt i.i.d., $P = 5$ & $+0.888$ & $+0.797$ & $+0.816$ \\
+prompt trajectory, $P = 5$ & $\mathbf{+1.008}$ & $\mathbf{+1.007}$ & $\mathbf{+1.043}$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

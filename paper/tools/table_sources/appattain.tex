@@ -1,0 +1,31 @@
+% stored table tab:appattain; input of tools/make_tables.py
+\begin{table}[ht]
+\caption{Readout quality on training tasks, few-shot, six seeds. Bold
+marks a readout that clears the $0.70$ gate, and the layer-$0$
+columns are the input control and are never marked.}
+\label{tab:appattain}
+\begin{center}\scriptsize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lcccccccl}
+\toprule
+ & \multicolumn{3}{c}{Prompt-DT} & \multicolumn{3}{c}{mini-DPT} & \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Family & inv top-1 & probe $R^2$ & layer 0 & inv top-1 & probe $R^2$ & layer 0 & verdict \\
+\midrule
+HalfCheetah-Vel & $\mathbf{0.909}$ & $\mathbf{0.961}$ & $0.897$ & $\mathbf{0.933}$ & $\mathbf{0.919}$ & $0.836$ & both pass \\
+Ant-Goal & $0.559$ & $\mathbf{0.920}$ & $0.647$ & $\mathbf{0.908}$ & $0.607$ & $0.422$ & one readout each \\
+Ant-Dir & $0.661$ & $\mathbf{0.829}$ & $0.619$ & $0.692$ & $\mathbf{0.727}$ & $0.595$ & probe for both \\
+Humanoid-Dir & $0.148$ & $0.461$ & $0.190$ & $0.224$ & $0.555$ & $0.005$ & no readout passes \\
+Hopper-Mass & $0.182$ & $0.140$ & $-0.009$ & $0.212$ & $0.697$ & $-0.062$ & no readout passes \\
+Walker-Mass & $0.407$ & $0.287$ & $0.149$ & $0.472$ & $0.444$ & $0.017$ & no readout passes \\
+Hopper-Friction & $0.193$ & $0.199$ & $0.252$ & $0.206$ & $0.505$ & $0.161$ & no readout passes \\
+Walker-Friction & $0.322$ & $-0.061$ & $0.000$ & $0.459$ & $-0.274$ & $-0.046$ & no readout passes \\
+mw-reach & $0.230$ & $-0.143$ & $0.311$ & $0.453$ & $0.462$ & $-0.281$ & read by behavior \\
+mw-reach-wall & $0.179$ & $0.459$ & $0.437$ & $0.498$ & $0.407$ & $-1.053$ & read by behavior \\
+mw-push & $0.305$ & $-0.640$ & $-0.156$ & $0.427$ & $0.173$ & $0.094$ & read by behavior \\
+mw-soccer & $0.142$ & $-0.364$ & $-0.273$ & $0.284$ & $-0.628$ & $-0.284$ & read by behavior \\
+mw-pick-place & $0.320$ & $0.568$ & $0.459$ & $0.659$ & $-0.156$ & $0.366$ & read by behavior \\
+mw-plate-slide & $0.200$ & $0.435$ & $0.320$ & $0.685$ & $0.337$ & $0.220$ & read by behavior \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

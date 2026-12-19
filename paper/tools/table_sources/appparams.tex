@@ -1,0 +1,24 @@
+% stored table tab:appparams; input of tools/make_tables.py
+\begin{table}[t]
+\caption{\textbf{Trainable parameter counts of every variant.} Counted as floating-point tensors of the saved checkpoint; the per-layer causal attention-mask buffers of the GPT-2 backbone are not parameters and are excluded. The last column gives the difference from the control of the same family for the intervention variants and the ratio to the small model (S) for the size variants.}
+\label{tab:appparams}
+\begin{center}\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{llcccrl}
+\toprule
+Variant & family & layers & width & heads & parameters & relative \\
+\midrule
+Prompt-DT (S), control & HalfCheetah-Vel & $3$ & $128$ & $1$ & $657{,}822$ &  \\
+statsC & HalfCheetah-Vel & $3$ & $128$ & $1$ & $664{,}752$ & $+6{,}930$ \\
+filmB & HalfCheetah-Vel & $3$ & $128$ & $1$ & $683{,}110$ & $+25{,}288$ \\
+Prompt-DT-M & HalfCheetah-Vel & $6$ & $256$ & $4$ & $4{,}864{,}545$ & $7.4\times$ S \\
+Prompt-DT-L & HalfCheetah-Vel & $12$ & $512$ & $8$ & $38{,}080{,}551$ & $57.9\times$ S \\
+mini-DPT (S) & HalfCheetah-Vel & $4$ & $128$ & $1$ & $800{,}650$ &  \\
+mini-DPT-M & HalfCheetah-Vel & $8$ & $256$ & $4$ & $6{,}333{,}198$ & $7.9\times$ mini-DPT (S) \\
+Prompt-DT (S), control & Ant-Dir & $3$ & $128$ & $1$ & $661{,}287$ &  \\
+statsC & Ant-Dir & $3$ & $128$ & $1$ & $668{,}227$ & $+6{,}940$ \\
+statsC & MW reach & $3$ & $128$ & $1$ & $670{,}162$ &  \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

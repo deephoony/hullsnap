@@ -3,8 +3,9 @@
 Official code of the ICLR 2027 paper
 
 > **What In-Context Reinforcement Learners Infer About Unseen Tasks**  
-> Chang-Hoon Jeong, Kisung Shin, Hanwool Sul, Luna Sung-eun Jang, Byoung-Tak Zhang  
+> Chang-Hoon Jeong, Kisung Shin<sup>\*</sup>, Hanwool Sul<sup>\*</sup>, Luna Sung-eun Jang<sup>\*</sup>, Byoung-Tak Zhang<sup>&dagger;</sup>  
 > Seoul National University  
+> <sup>\*</sup>Equal contribution. <sup>&dagger;</sup>Corresponding author.  
 > *International Conference on Learning Representations (ICLR), 2027*
 
 In-context reinforcement learning agents adapt to a new task from a prompt. The paper studies task families that differ in one continuous parameter, such as a target speed or a body mass, and asks what an agent infers when this parameter lies beyond the range of its training tasks. A wrong inference and a failed execution both lower return, so the paper reads the agent's task estimate while the state is held fixed and only the prompt changes:

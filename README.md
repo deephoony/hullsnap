@@ -1,5 +1,7 @@
 # What In-Context Reinforcement Learners Infer About Unseen Tasks
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.32402-b31b1b.svg)](https://arxiv.org/abs/2612.32402)
+
 Official code of the ICLR 2027 paper
 
 > **What In-Context Reinforcement Learners Infer About Unseen Tasks**  
@@ -232,7 +234,8 @@ HULLSNAP_OUT          output directory of the paper scripts (default: the curren
   title     = {What In-Context Reinforcement Learners Infer About Unseen Tasks},
   author    = {Jeong, Chang-Hoon and Shin, Kisung and Sul, Hanwool and Jang, Luna Sung-eun and Zhang, Byoung-Tak},
   booktitle = {International Conference on Learning Representations},
-  year      = {2027}
+  year      = {2027},
+  url       = {https://arxiv.org/abs/2612.32402}
 }
 ```
 

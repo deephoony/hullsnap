@@ -20,6 +20,9 @@ Where the readout is reliable, the estimate of a prompted decision transformer s
 
 ## What the repository contains
 
+<details>
+<summary>The package, the scripts and the shipped files</summary>
+
 | Path | Contents |
 | --- | --- |
 | `hullsnap/` | The package: models (the prompt-attention and code-bottleneck decision transformer, mini-DPT, a vendored GPT-2), the fourteen task families (`envs/`), data loading, the rollout loop, the expert loader and the task metric |
@@ -40,6 +43,8 @@ Where the readout is reliable, the estimate of a prompted decision transformer s
 | `reproduce.py` | Regenerates the table bodies, the number macros and the figures on a CPU |
 | `tests/` | `test_model.py` (model test) and `smoke_readout.py` (the readout pipeline on a small synthetic family) |
 
+</details>
+
 ## Regenerating the tables and figures
 
 ```sh
@@ -48,6 +53,9 @@ python reproduce.py all --check
 ```
 
 The first run unpacks `data/results.tar.xz` into `data/unpacked/` and checks every file against `data/MANIFEST.sha256`. `--check` compares every generated text file byte for byte with the expected file in `expected/`. Outputs go to `out/` (`--out DIR` to change). The run takes about 5 seconds on one CPU core and needs no checkpoint, no dataset and no simulator. One command per group:
+
+<details>
+<summary>One command per group, and what each one reads</summary>
 
 ```
 python reproduce.py numbers      the number macros of the text (results/numbers.tex, results/app_numbers.tex)
@@ -70,7 +78,12 @@ Table, figure and appendix numbers are those of the paper.
 
 The files in `expected/results/` are the files the paper was compiled from. Their first line names the script that wrote them with the path names of the paper's source tree (`tools/make_tables.py`, `rev2026-11/ledger.json`), and these lines are kept so that the files stay identical.
 
+</details>
+
 ### What each table reads
+
+<details>
+<summary>The 44 table bodies and the result files behind them</summary>
 
 Ten of the 44 table bodies are not computed from a result file. They are set from a stored table in `paper/tools/table_sources/`, and `make_tables.py` only brings them to the common style. They hold definitions and settings as well as results, and their cells were verified when the stored tables were written. Five more bodies start from a stored table and read or check part of their cells in a result file. The list below marks both kinds as stored and names every result file that is read. Paths in the last column are relative to the unpacked result files.
 
@@ -120,7 +133,12 @@ Ten of the 44 table bodies are not computed from a result file. They are set fro
 | 42 | The bound of Theorem 1 against the measured return loss of Prompt-DT | `tab_appthm1bound.tex` | `rebuttal/analysis/cheetah-vel-custom/thm1_sweep/thm1_constants.json` |
 | 43 | Self-context agents on HalfCheetah-Vel | `tab_appselfcontext.tex` | `rebuttal/agg/t1_summary.json` |
 
+</details>
+
 ## The result files
+
+<details>
+<summary>The layout, and what was edited</summary>
 
 `data/results.tar.xz` unpacks to the layout the scripts read (`$HULLSNAP_DATA`):
 
@@ -150,7 +168,12 @@ Every value is as the aggregators wrote it. In 6 files a free-text note field wa
 
 The self-context agents of Appendix G.7 (AD, DPT and their mixture-of-experts variants) were trained and rolled out with a separate code base. Their rollouts are shipped as per-task outputs (`per_task.csv`: returns and achieved speeds per window, averaged over trials; `steady_velocity.csv`: the achieved steady speed of every task, trial and episode), and `scripts/aggregate_self_context.py` is the aggregation step.
 
+</details>
+
 ## Running a readout on a checkpoint
+
+<details>
+<summary>The commands, family by family</summary>
 
 The readouts need checkpoints, the converted datasets and the per-task SAC policies, which are not uploaded yet (see Checkpoints and datasets below). With them, the readouts of the paper are run as follows (HalfCheetah-Vel, Prompt-DT, seed 0). MuJoCo 2.1 with mujoco-py is needed for the rollouts and for the sanity rollout of the inversion. The teacher-forced replay and the probes run on a CPU without a simulator.
 
@@ -199,6 +222,8 @@ Without `--rtg_target`, the rollouts use each task's own expert return, the prot
 
 Without checkpoints, `python tests/smoke_readout.py` runs this pipeline on a small synthetic family. It trains a one-layer Prompt-DT and a one-layer mini-DPT for 40 iterations, runs the teacher-forced replay for both and the probe on each replay (about 20 seconds on a CPU; it needs torch and numpy only). `python -m unittest discover -s tests` runs the model test.
 
+</details>
+
 ## Checkpoints and datasets
 
 The checkpoints, the converted offline datasets, the per-task SAC experts and the logged rollouts with hidden states are too large for a git repository, and they are not uploaded yet. They will be hosted separately, and this section will then link to them. The rollout code of the self-context agents belongs to a separate code base, and this section will link to it as well once it is released. Until then the readouts and the aggregators over them cannot be rerun, while the table and figure scripts and the self-context aggregation can, since they read only the result files shipped here.
@@ -216,6 +241,9 @@ Tested with Python 3.10.20, torch 2.11.0, numpy 1.23.5, scipy 1.15.3, pandas 2.3
 
 ## Environment variables
 
+<details>
+<summary>The six variables and their defaults</summary>
+
 ```
 HULLSNAP_DATASETS     converted datasets (default ./data)
 HULLSNAP_RESULTS      default output root of the trainers and rollout loggers (default ./results)
@@ -226,6 +254,8 @@ HULLSNAP_CKPTS        checkpoints read by scripts/m4_positive_control.sh and, fo
                       attainment, by scripts/aggregate_negative_control.py (default ./checkpoints)
 HULLSNAP_OUT          output directory of the paper scripts (default: the current directory)
 ```
+
+</details>
 
 ## Citation
 
